@@ -41,6 +41,7 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 
 ## Clothes
 
+- [The Small Home](https://thesmallhome.co.uk/collections/merino-wool-gilet-uk/products/merino-gilet): merino gilet
 - [Mint Velvet](https://mintvelvet.com/products/burgundy-funnel-neck-jacket): burgundy funnel neck jacket
 - [Wild Swans](https://wild-swans.com/products/essentiel-antwerp-kamoo-cardigan-dusty-green): Essentiel Antwerp Kamoo cardigan, dusty green
 - [Vivere London](https://viverelondon.com/products/azra-cow-print-jacket): Azra cow print jacket
