@@ -107,6 +107,10 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 
 - [Hume Health](https://humehealth.com/en-gb): smart body composition scale and health tracker
 
+## Gadgets
+
+- [MK SIGNAL](https://makinggk.com/): ESP32 hacker gadgets and kits such as the Marauder and NRF Box
+
 ## Jewellery
 
 - [7879](https://7879.co/): pure gold, most expensive, solid
