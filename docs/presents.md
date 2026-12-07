@@ -114,6 +114,7 @@ Inspiration for presents. Some of the shops are in Brighton, UK.
 ## Jewellery
 
 - [7879](https://7879.co/): pure gold, most expensive, solid
+- [Hoops + Chains LDN](https://hoopsandchains.com/): waterproof hoops and chains, designed in South London
 - [Jeremy Hoye](https://www.jeremy-hoye.co.uk/): long-established Brighton-based jeweller (near the station)
 - [Loel](https://loel.co.uk/): gold
 - [Missoma](https://www.missoma.com/products/zenyu-fan-necklace-18ct-gold-plated): tops 14ct
