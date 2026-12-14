@@ -24,6 +24,7 @@ tags:
 - https://searchdns.netcraft.com - what's that site running?
 - https://www.exploit-db.com/searchsploit
 - https://pipl.com/
+- [UserSearch](https://usersearch.com/) - Professional username, email and phone research across public and premium data in one platform. Some username searches need no account; full access requires an approved professional account (18+), and premium data is paid.
 - https://haveibeenpwned.com/
 - https://wigle.net/
 - https://www.peekyou.com/
